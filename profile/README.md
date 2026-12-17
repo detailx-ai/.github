@@ -89,5 +89,5 @@ curl -X POST "https://www.detail-x.ai/api/v1/developer/generations" \
   <a href="https://www.detail-x.ai/privacy/">Privacy Policy</a> ·
   <a href="https://www.detail-x.ai/zdr/">Enterprise ZDR</a> ·
   <a href="https://www.detail-x.ai/support/">Support</a> ·
-  <a href="mailto:developer@detail-x.ai">developer@detail-x.ai</a>
+  <a href="mailto:support@detail-x.ai">support@detail-x.ai</a>
 </p>
